@@ -1,0 +1,157 @@
+
+/* =================================
+   RESPONSIVE STYLES
+================================= */
+
+@media (max-width: 991px) {
+
+    .custom-navbar {
+        padding: 12px 0;
+    }
+
+    .navbar-collapse {
+        background: #11111f;
+        padding: 20px;
+        margin-top: 15px;
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 12px;
+    }
+
+    .nav-link {
+        padding: 12px 0 !important;
+    }
+
+    .navbar-nav .btn {
+        margin-top: 10px;
+    }
+
+    .hero-section {
+        padding-top: 120px;
+        padding-bottom: 60px;
+    }
+
+    .hero-visual {
+        max-width: 550px;
+        margin: auto;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .section-padding {
+        padding: 80px 0;
+    }
+
+    .social-links {
+        justify-content: flex-start;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 43px;
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        text-align: center;
+    }
+
+    .hero-stats {
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .hero-stats h3 {
+        font-size: 17px;
+    }
+
+    .hero-stats p {
+        font-size: 11px;
+    }
+
+    .hero-visual {
+        padding: 15px;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .floating-card {
+        padding: 10px;
+    }
+
+    .floating-card strong {
+        font-size: 10px;
+    }
+
+    .floating-card small {
+        font-size: 9px;
+    }
+
+    .card-one {
+        left: -5px;
+    }
+
+    .card-two {
+        right: -5px;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .about-title {
+        font-size: 28px;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+
+    .product-content {
+        padding: 20px;
+    }
+
+    .product-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .contact-card {
+        padding: 22px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+        bottom: 18px;
+        right: 18px;
+    }
+}
